@@ -1,0 +1,5 @@
+{
+  "name": "wofuv",
+  "version": "0.1.0",
+  "description": "Ws trim checks for XML documents (typescript, single file, no dependencies)"
+}
